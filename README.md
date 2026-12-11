@@ -2,6 +2,8 @@
 ## AI/ML | Product | Analytics & Automations
 ### Final-year Engineering Student (AI/ML) @ VIT Chennai | Open to SWE, AI, Analyst & PM internships
 
+**3rd place, S&P Global Code to Connect Hackathon** with [Meridian](https://github.com/pavithra2870/VIT-Pavithra-SP-Hackathon)
+
 ### Stuff I can work with:
 
 <p align="left">
@@ -12,27 +14,32 @@
 
 ### Tech Stack & Skills
 
-* **Languages:** Python, JavaScript, Java, C++, R
-* **LLMs & Agentic AI:** Ollama (Llama 3), Google Gemini, Groq, Prompt Engineering, RAG, Multi-Agent Systems, LangChain, Google Genkit, Amazon Bedrock & Lex, RLHF alignment, MCP
+* **Languages:** Python, JavaScript, Java, C++, SQL, R
+* **LLMs & Agentic AI:** LangGraph, LangChain, MCP, Claude Code, Multi-Agent Systems, Tool Calling, Human-in-the-Loop, RAG, Prompt Engineering, Langfuse, Google Gemini, Groq, Ollama, NVIDIA Nemotron, Google Genkit, Amazon Bedrock & Lex, RLHF alignment
 * **RAG & Vector Search:** FAISS, BM25 (hybrid retrieval), reciprocal rank fusion, cross-encoder reranking, sentence-transformers
-* **ML / Deep Learning:** PyTorch, scikit-learn, XGBoost, LightGBM, LSTM + Attention, Hugging Face Transformers, spaCy, FLAIR, DeBERTa
+* **ML / Deep Learning:** PyTorch, scikit-learn, XGBoost, LightGBM, CatBoost, LSTM + Attention, Transformers, Hugging Face, spaCy, FLAIR, DeBERTa, anomaly detection, time-series forecasting
 * **Reinforcement Learning:** DQN, PPO, offline CQL, SARSA, Gymnasium, action masking
-* **Evaluation & Statistics:** baselines and ablations, held-out splits, bootstrap confidence intervals, permutation tests, pandas, SciPy, statsmodels
+* **Evaluation & Statistics:** baselines and ablations, held-out splits, bootstrap confidence intervals, permutation tests, A/B testing, survival analysis, conformal prediction, pandas, SciPy, statsmodels
+* **Product:** user interviews, prioritisation (RICE, MoSCoW), success metrics and guardrails, experiment design, retention analysis, Figma
 * **Explainable AI:** SHAP, counterfactual XAI, bias/fairness auditing
 * **Voice & Speech:** AssemblyAI
-* **Web Development:** React, Node.js, Express, FastAPI, Vite, Tailwind CSS, Framer Motion, Leaflet.js
+* **Web Development:** React, Node.js, Express, FastAPI, REST APIs, Server-sent events, WebSockets, Pydantic, Vite, Tailwind CSS, Framer Motion, Leaflet.js
 * **Databases:** MongoDB, Firebase Firestore, DynamoDB, FAISS, SQLite, DuckDB, Redis, PostgreSQL (Supabase)
 * **Cloud & DevOps:** AWS (Lambda, API Gateway, Cognito, DynamoDB, Bedrock, S3, CloudWatch), Firebase, Docker, Hugging Face Spaces, Render, Vercel
-* **Testing & Tools:** Git, Selenium, Playwright, pytest, Postman
+* **Testing & Tools:** Git, GitHub Actions, Selenium, Playwright, pytest, Postman, Jira, Confluence
 
 ### Projects
 
+* **[Ferry — Agentic Data Migration](https://pavithra2870.github.io/Ferry-Data/)**: moves messy member data into a new system. The AI proposes the rules, code applies them, a person approves the load. 97% of rows right on made-up data, against 44% when the same model rewrote rows itself.
+* **[LogPulse](https://pavithra2870.github.io/LogPulse/)**: AI agents that watch server logs, warn early and suggest what to do, with log lines as proof. Flags failing storage blocks from their first 60 seconds at 95.3% precision on unseen public logs.
 * **[NEXUS — Document Intelligence](https://github.com/pavithra2870/Consultancy-AI)**: a local-first platform that answers from your documents with numbered citations and refuses when the evidence isn't there. Hybrid retrieval, a GDPR/CCPA checker and a due-diligence analyser that check every claim against its source.
 * **[ComplianceAI](https://github.com/pavithra2870/Call-Center-Compliance)**: call-center compliance monitoring that actually understands Tanglish and Hinglish. Every AI decision comes with a receipt — a direct transcript quote, not just a score.
 * **[GEO Bias Analyzer](https://pavithra2870.github.io/GEO-Bias-Analyzer/)**: I asked 14 AI models which brands to buy, 15,000 times. A few brands win, the model matters more than the wording, and about 1 mention in 10 points to a product that no longer exists.
+* **[ChurnTrace](https://pavithra2870.github.io/Churn-Trace/)**: do people come back after a chatbot says no? Across 837,972 real conversations, 27% returned within a week after a first-chat refusal, against 39% otherwise. A link, not proof of cause.
+* **[ProExp-MCP](https://pavithra2870.github.io/ProExp-MCP/)**: an MCP server that answers "can we ship this?" about an A/B test. Code decides the verdict, so the assistant can't be talked into calling a lucky spike a win.
 * **[OAuth Guides](https://oauth-guides-o66y.onrender.com/)**: an agent that researches any API provider and tells you how hard it is to get an OAuth app approved, how long it takes, and who does what. The model writes; code verifies every quote.
 * **[Agent-Orchestra-RL](https://pavithra2870.github.io/Agent-Orchestra-RL/)**: a reinforcement-learning support agent that picks the next tool to call. Safety rules live in code: 98.5% on 1,410 held-out scenarios, zero rule violations, and I report that a hand-written playbook still beat it.
-* **[Meridian — Risk Intelligence Platform](https://github.com/pavithra2870/VIT-Pavithra-SP-Hackathon)**: an offline-first AI risk intelligence platform that transforms 50K+ financial documents into explainable risk signals, constrained portfolio rebalancing, and multi-asset stress tests across 4 synthetic portfolios - powered by NLP, deterministic risk models, and an optional local LLM copilot.
+* **[Meridian — Risk Intelligence Platform](https://github.com/pavithra2870/VIT-Pavithra-SP-Hackathon)**: 🥉 3rd place, S&P Global Code to Connect. An offline-first AI risk intelligence platform that transforms 50K+ financial documents into explainable risk signals, constrained portfolio rebalancing, and multi-asset stress tests across 4 synthetic portfolios - powered by NLP, deterministic risk models, and an optional local LLM copilot.
 * **[Fact Knowledge Layer](https://github.com/pavithra2870/Fact-Knowledge-Layer)**: evidence-first document intelligence that extracts structured facts from PDFs with verifiable citations, then uses hybrid FAISS + BM25 retrieval, cross-encoder reranking, and contextual reasoning to distinguish genuine contradictions from differences caused by time period, geography, units, or estimates. Built with React + FastAPI, multi-provider LLM routing, OCR, and an interactive knowledge graph.
 * **[CivicBot](https://github.com/pavithra2870/CivicBot)**: report a pothole over WhatsApp, get it triaged by an LLM before a human even looks at it. 100% serverless AWS.
 * **[NurtureAI](https://github.com/pavithra2870/NurtureAI)**: a bilingual AI parenting assistant where safety doesn't trust the LLM — a deterministic rule engine can bypass or override the model entirely on emergency queries. RAG-grounded advice, voice input, English + Arabic.
